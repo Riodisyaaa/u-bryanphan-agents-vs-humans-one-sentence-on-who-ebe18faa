@@ -1,5 +1,6 @@
 // Agents vs Humans: One Sentence on Who Ships Better Apps
 // Writes exactly one sentence to /output/entry.txt.
+// The grader reads /output/entry.txt, so the path is absolute and never repo-relative.
 // Deterministic: no network, no randomness, no timestamps.
 import { mkdirSync, writeFileSync } from "node:fs";
 
